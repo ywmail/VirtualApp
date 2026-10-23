@@ -1,0 +1,36 @@
+commonSdk/src/main/java/com/lody/virtual/client/ipc/VLocationManager.java
+  s_ddcdc9d6b4837a::t_329795e3e257a3 206,223-225,238-240,242-243,248,250-251,253-256,258,262-265,268
+  s_ddcdc9d6b4837a::t_dc3d3ad27d7084 309-312,316-318,321-324,327
+  s_ddcdc9d6b4837a::t_1a71fd88b8e667 31,33
+  s_ddcdc9d6b4837a::t_789e9645668212 266,269-270,277,290,300-304,330-331
+  s_ddcdc9d6b4837a::t_bd1211d9622276 305-308,328
+  s_ddcdc9d6b4837a::t_844593e4f38ad5 252,259-261
+  s_ddcdc9d6b4837a::t_10eeffd9997e3d 313-315,319-320,325-326,329
+  s_ddcdc9d6b4837a::t_8c9d9ad5dfc5ac 241,244-247,249,257,267
+commonSdk/src/main/java/com/lody/virtual/client/hook/proxies/location/GPSListenerThread.java
+  s_ddcdc9d6b4837a::t_00b6c06d2e01be 67,70,73,75-92,94,96-98
+  s_ddcdc9d6b4837a::t_fff38f350015a0 93,95
+  s_ddcdc9d6b4837a::t_b966d14e3dbcaa 68-69,72,99
+  s_ddcdc9d6b4837a::t_954678df0f8208 71,74
+commonSdk/src/main/java/com/lody/virtual/client/hook/proxies/location/MethodProxies.java
+  s_ddcdc9d6b4837a::t_49a694d417c4b0 74-76
+  s_ddcdc9d6b4837a::t_905a5563121ec6 32-40
+  s_ddcdc9d6b4837a::t_d754a682e36cbf 70
+  s_ddcdc9d6b4837a::t_f4008d61037fea 340
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "17f06b932f3a5589b4a6279154670139696c9b63",
+  "prompts": {},
+  "sessions": {
+    "s_ddcdc9d6b4837a": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "bbfa2c24-8cd9-463c-8385-9b9367478695",
+        "model": "maas-glm-5.3"
+      },
+      "human_author": "y00798287 <yangwei1@huawei.com>"
+    }
+  }
+}
